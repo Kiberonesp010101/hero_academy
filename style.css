@@ -1,0 +1,58 @@
+h1{
+    color: rgb(1, 104, 75);
+}
+.Теории{
+    background-color: rgb(236, 252, 252);
+}
+img
+{
+    border-radius: 30px;
+    width: 160px;
+    height: 310px;
+    justify-content: left;
+    border:5px solid  rgb(95, 90, 105); 
+    background-color: white;
+    
+}
+h3{
+   display: flex;
+   align-items: center;
+
+   
+}
+.class{
+    background-color: rgb(183, 207, 235);
+}
+.b2{
+      background-color: rgb(209, 223, 252);
+}
+.vr{
+    background-color: rgb(213, 192, 247);
+}
+.cv{
+    background-color: rgb(255, 236, 151);
+}
+.gg{
+    background-color: rgb(255, 246, 196);
+}
+.ff{
+    background-color: rgb(150, 211, 173);
+}
+.rr{
+    background-color: rgb(201, 241, 218);
+}
+.hh{
+    background-color: rgb(247, 147, 147);
+}
+.dd{
+background-color: rgb(255, 185, 185);
+}
+.ee{
+    background-color: rgb(240, 177, 177);
+}
+.ww{
+    background-color: rgb(252, 177, 177);
+}
+.qq{
+    background-color: rgb(212, 235, 255);
+}
